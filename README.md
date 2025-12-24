@@ -1,2 +1,0 @@
-# Nadine-Onyango
-Resume 
